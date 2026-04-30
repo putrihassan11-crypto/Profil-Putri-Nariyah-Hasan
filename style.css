@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ebf3fc;
+}
+
+/* HEADER */
+header {
+    background: #191970;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header span {
+    color: #f5f8fa;
+}
+
+/* NAVBAR */
+nav {
+    background: #060606;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: rgb(253, 252, 252);
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #4da3ff;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.left {
+    width: 30%;
+}
+
+.right {
+    width: 70%;
+}
+
+/* CARD */
+.card {
+    background: #f9f8f8;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* PROFILE */
+.profile {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 10px auto;
+}
+
+/* NAMA & SUB */
+.card h2 {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+
+
+/* HOBI */
+h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.hobi {
+    background: #ebf5fe;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ICON HOBI */
+.hobi i {
+    color: #08090b;
+    font-size: 18px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+td:first-child {
+    background: #191970;
+    color: white;
+    width: 35%;
+    font-weight: bold;
+}
+
+/* TENTANG */
+.tentang-title {
+    margin-top: 20px;
+}
+
+.tentang {
+    margin-top: 10px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* FOOTER */
+footer {
+    background: #030303;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
